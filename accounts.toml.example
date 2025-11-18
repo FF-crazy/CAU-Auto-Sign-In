@@ -1,0 +1,13 @@
+[config]
+use_infinite = true # if priorly use inifite data
+usage_threshold_gb = 30 # Critical usage(GB) for switching to the next account
+
+[[account]]
+account_id = 2022
+nickname = "test"
+password = "123456"
+
+[[account]]
+account_id = 2023
+nickname = "another"
+password = "1234556
