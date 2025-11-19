@@ -1,5 +1,5 @@
 from typing import Optional
-import io
+import src.io as io
 
 class Account:
     def __init__(self, account_id: int, nickname: str, password: str)-> None:
@@ -25,4 +25,5 @@ class Account:
     def is_available(self)-> bool:
         if self.data_info is None:
             return False
-        return self.data_info[0] or self.data_info[1] < io.config.usage_threshold_gb
+        config = io.load_config()
+        return self.data_info[0] == -1 or self.data_info[1] < config.usage_threshold_gb * 1000

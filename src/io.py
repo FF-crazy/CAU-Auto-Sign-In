@@ -13,7 +13,7 @@ def load_config()-> Config:
     return Config(config["config"]["use_infinite"], int(config["config"]["usage_threshold_gb"]))
 
 def load_accounts()-> list[Account]:
-    with open("accounts.toml", "r") as f:
+    with open("./accounts.toml", "r") as f:
         accounts = toml.load(f)
         ret: list =  [Account(account["account_id"], account["nickname"], account["password"]) for account in accounts["account"]]
         if len(ret) == 0:
