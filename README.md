@@ -26,4 +26,4 @@ uv venv && uv sync
 ## future assignment
 
 * 加入守护进程，每天定时自动轮循（可操作性存疑，毕竟你也不想打游戏的时候突然断线吧），这个有需求的自己找个ai糊一个脚本完事了
-* 用Rust重写（）
+* 用Rust重写（）[已经实现了](https://github.com/FF-crazy/CAU-Auto-Sign-In-Rust)
